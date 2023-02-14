@@ -8,8 +8,7 @@ BC DTS Open Source Product Team -Sprint Feb 9 - Feb 22 GOALS
 6) Traction/Tenant UI holder/verifier functions-Lucas/Sherman/Guru
 7) Continue to Improve team Agile/Scrum process/ceremonies - Hitesh/Kyle/Emiliano
 8) ACA-Py #2111- Jamie
-9) ACA-Py #1950- Jamie
-
+9) ACA-Py #1950- Jamie- (REMOVED from goal list)
 10)ACA-Py #2108- Ian
 11) Multiple Presentation/Creds- Shaanjot/Ian
 
