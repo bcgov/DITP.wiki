@@ -4,4 +4,3 @@
 4. Traction Basic Messaging improvements
 5. OCA UI Design
 6. Aligning DIDComm DIDs with Aries RFCs and AFJ , so that BC Wallet and ACA-Py instances can both using AIP 2.0 Protocols.
-7. 
