@@ -9,5 +9,6 @@
 7. Supporting "Code with us" activities
 8. Ian Farewell tour/Transition items 
 9. LCRB Agent Hosting Deployments 
-10. De-commission of Old repos 
+10. De-Commission of old demos
+
 
