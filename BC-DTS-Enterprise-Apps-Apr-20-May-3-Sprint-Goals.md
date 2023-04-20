@@ -13,3 +13,5 @@ BC DTS Enterprise Apps Apr 2-May 3 Sprint Goals
 6)Tenant UI Testing Framework Set-Up
 
 7)VC-AuthN 2.0 non-wallet handling of QR Codes
+
+8) Sysdig alerts to be 100 % completed 
