@@ -1,8 +1,8 @@
-1) Sysdig alerts to be 100 % completed- To be contd
+1) Sysdig alerts to be 100 % completed
 
-2) Multi- Ledge read support (Traction)- To be contd
+2) Multi- Ledge read support (Traction)
 
-3) Log access for hosted agents(Aca-Py)- To be contd
+3) Log access for hosted agents(Aca-Py)
 
 4) VC-AuthN HELM charts
 
