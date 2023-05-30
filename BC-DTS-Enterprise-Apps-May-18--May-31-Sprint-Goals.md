@@ -18,3 +18,5 @@
 
 10) Deployment of workshop instance of Traction 
 
+11) Complete End to End Traction UI Verifier flow 
+
