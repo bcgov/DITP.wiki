@@ -1,8 +1,8 @@
 1) Sysdig alerts to be 100 % completed- ( Contd) 
 
-2) Multi- Ledge read support (Traction)-  ( Contd) 
+2) Multi- Ledge read support (Traction)-  ( Contd) Carry fwd TBC
 
-3) Log access for hosted agents(Aca-Py)-  ( Contd) 
+3) Log access for hosted agents(Aca-Py)-  ( Contd) Carry fwd TBC
 
 4) VC-AuthN HELM charts-  ( Contd) 
 
@@ -14,7 +14,7 @@
 
 8) OIDC Architecture Decision
 
-9) Endorser Deployment ( Contd) 
+9) Endorser Deployment ( Contd) Carry fwd TBC
 
 10) Deployment of workshop instance of Traction 
 
