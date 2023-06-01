@@ -1,4 +1,4 @@
-1) Needs of Delivery Group 
+1) Needs of Delivery Group ( Debug connection issues ) 
 
 2) Pull request reviews 
 
