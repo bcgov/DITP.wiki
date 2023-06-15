@@ -3,3 +3,4 @@
 3) Deploying new endorsers
 4) OIDC Access to Traction TenantUI
 5) Multi-Ledger support in Traction
+6) Pluginification
