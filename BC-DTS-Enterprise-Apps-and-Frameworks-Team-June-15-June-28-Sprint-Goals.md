@@ -4,3 +4,5 @@
 4) OIDC Access to Traction TenantUI
 5) Multi-Ledger support in Traction
 6) Pluginification
+7) Peer-DID Implementation
+ 
