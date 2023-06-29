@@ -6,3 +6,4 @@
 6) Pluginification
 7) Peer-DID Implementation
 8) Centralized logging
+9) New Theming System
