@@ -5,3 +5,4 @@
 5) Multi-Ledger support in Traction
 6) Pluginification
 7) Peer-DID Implementation
+8) Centralized logging
