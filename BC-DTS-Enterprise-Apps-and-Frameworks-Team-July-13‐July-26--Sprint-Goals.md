@@ -7,8 +7,7 @@
 5) Peer-DID Implementation
 6) Centralized logging ( TBC rename the goal with Emiliano ) 
 7) Websocket for Communicating Status
-8) New Theming System
-9) Pluginification
-10) OIDC Access to Traction TenantUI
+8) New Theming System - ( TBC with goal with Emiliano ) 
 
-Deployment configurations (Helm charts) TBC/closed 
+
+Deployment configurations (Helm charts) -TBC/closed 
