@@ -1,9 +1,14 @@
-1) Deployment configurations (Helm charts)
-2) Deploying new Traction
+1) Traction Deployment
+- Multi-Ledger support in Traction
+- Per Tenant Settings( all stories under Epic # 532) 
+2) VC - Authn 2.0 Deployment
 3) Deploying new endorsers
 4) Multi-Ledger support in Traction
 5) Peer-DID Implementation
-6) Centralized logging
-7) New Theming System
-8) Pluginification
-9) OIDC Access to Traction TenantUI
+6) Centralized logging ( TBC rename the goal with Emiliano ) 
+7) Websocket for Communicating Status
+8) New Theming System
+9) Pluginification
+10) OIDC Access to Traction TenantUI
+
+Deployment configurations (Helm charts) TBC/closed 
