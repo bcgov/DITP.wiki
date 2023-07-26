@@ -4,7 +4,6 @@
 2) VC - Authn 2.0 Deployment
 - Improve VC -Authn 2.0 logging 
 3) Deploying new endorsers
-4) Multi-Ledger support in Traction
-5) Peer-DID Implementation
-6) Websocket for Communicating Status
+4) Peer-DID Implementation
+5) Websocket for Communicating Status
 
