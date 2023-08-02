@@ -1,4 +1,4 @@
-Sherman- 
+Sherman- Oct 10-13, Nov 8-30.
 
 Andrew-
 
