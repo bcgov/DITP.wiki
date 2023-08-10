@@ -14,7 +14,7 @@
 
 8.IDIM Bug
 
-9. Multi Ledger Implementation
+9.Multi Ledger Implementation
 
-10 . Sysdig Monitoring and alerts for traction 
+10.Sysdig Monitoring and alerts for traction 
 
