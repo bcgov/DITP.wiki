@@ -9,3 +9,12 @@
 5.Api-Key for tenants in Traction
 
 6.Peer DID Implementation (continue)
+
+7.Update and Deploy Tails server 
+
+8.IDIM Bug
+
+9. Multi Ledger Implementation 
+
+10 . Sysdig Monitoring and alerts for traction 
+
