@@ -14,12 +14,12 @@
 
 8.Fix AATH failing tests​
 
-9.Release and deploy ACA-Py 0.10.2
+9.Fix ACA-Py endorsement of Revocation registry Entry transactions
 
-10.Fix ACA-Py endorsement of Revocation registry Entry transactions
+10.Release and deploy ACA-Py 0.10.2
 
 11.Deploy Traction sandbox instance ( Contd)​
 
 12.Traction Sandbox automation
 
-13. MDS Integration 
+13.MDS Integration 
