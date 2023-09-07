@@ -16,8 +16,10 @@
 
 9.Release and deploy ACA-Py 0.10.2
 
-10.Deploy Traction sandbox instance ( Contd)​
+10.Fix ACA-Py endorsement of Revocation registry Entry transactions
 
-11.Traction Sandbox automation
+11.Deploy Traction sandbox instance ( Contd)​
 
-12. MDS Integration 
+12.Traction Sandbox automation
+
+13. MDS Integration 
